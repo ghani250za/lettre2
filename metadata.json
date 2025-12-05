@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Copy of Rédacteur de Lettres Interactif",
+  "description": "An interactive French letter drafting tool where users can click specific phrases to see synonyms, explanations, and alternatives powered by Gemini AI.",
+  "requestFramePermissions": []
+}
